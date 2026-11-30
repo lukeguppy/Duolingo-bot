@@ -1,12 +1,12 @@
 # Streak Status
-Last run on: 2026-11-30 02:56:29 UTC
+Last run on: 2026-11-30 03:22:45 UTC
 
 ```
-trackedAt: 2026-11-30T02:56:28.076Z
+trackedAt: 2026-11-30T03:22:43.133Z
 verified: true
 reason: Session credited 10 XP; streak complete for 2026-11-30.
-streak: 1330 -> 1331 (delta 1)
-xp: 51712 -> 51722 (delta 10)
+streak: 1331 -> 1331 (delta 0)
+xp: 51722 -> 51732 (delta 10)
 lastExtendedDate: 2026-11-30
 ```
 
@@ -21,67 +21,69 @@ lastExtendedDate: 2026-11-30
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2552) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:2565) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2552) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:2565) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
 [dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
 Session data captured
+Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
+Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "to share" <-> "compartir"
-Solving Pair: "happy" <-> "feliz"
-Solving Pair: "in love" <-> "enamorado"
-Solving Pair: "romantic" <-> "romántico"
-Solving Pair: "date" <-> "cita"
+Solving Pair: "journal" <-> "diario"
+Solving Pair: "best friend" <-> "mejor amigo"
+Solving Pair: "unfriendly" <-> "antipático"
+Solving Pair: "to argue" <-> "discutir"
+Solving Pair: "secret" <-> "secreto"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "essential-challenge-tap-token"
-Solving Self-Match: "animal-challenge-tap-token stuffed"
-Solving Self-Match: "share-challenge-tap-token to"
-Solving Self-Match: "happy-challenge-tap-token"
-Solving Self-Match: "stand-challenge-tap-token"
-Solving Self-Match: "source-challenge-tap-token"
-Solving Self-Match: "in love-challenge-tap-token"
-Solving Self-Match: "rich-challenge-tap-token"
-Solving Self-Match: "romantic-challenge-tap-token"
-Solving Self-Match: "date-challenge-tap-token"
-Solving Self-Match: "end of school the year-challenge-tap-token"
-Solving Self-Match: "pleasant-challenge-tap-token"
-Solving Self-Match: "to wash-challenge-tap-token"
+Solving Self-Match: "unfriendly-challenge-tap-token"
+Solving Self-Match: "beef-challenge-tap-token"
+Solving Self-Match: "street-challenge-tap-token"
+Solving Self-Match: "king-challenge-tap-token"
+Solving Self-Match: "arrive-challenge-tap-token to"
+Solving Self-Match: "sad-challenge-tap-token"
+Solving Self-Match: "secret-challenge-tap-token"
+Solving Self-Match: "journal-challenge-tap-token"
+Solving Self-Match: "clean-challenge-tap-token"
+Solving Self-Match: "false-challenge-tap-token"
+Solving Self-Match: "best friend-challenge-tap-token"
+Solving Self-Match: "argue-challenge-tap-token to"
+Solving Self-Match: "before-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "happy" <-> "feliz"
-Solving Pair: "in love" <-> "enamorado"
-Solving Pair: "date" <-> "cita"
-Solving Pair: "to wash" <-> "lavar"
-Solving Pair: "stuffed animal" <-> "peluche"
-Solving Pair: "rich" <-> "rico"
-Solving Pair: "vegan" <-> "vegano"
-Solving Pair: "broken" <-> "separarse"
-Solving Pair: "cheerful" <-> "alegre"
-Solving Pair: "perpetrator" <-> "autor"
-Solving Pair: "pleasant" <-> "agradable"
-Solving Pair: "(to) sit down" <-> "sentarse"
-Solving Pair: "to share" <-> "compartir"
-Solving Pair: "jewel" <-> "joya"
-Solving Pair: "wait" <-> "espere"
-Solving Pair: "romantic" <-> "romántico"
-Solving Pair: "end of the school year" <-> "fin de curso"
-Solving Pair: "stand" <-> "significar"
-Solving Pair: "source" <-> "fuente"
-Solving Pair: "essential" <-> "esencial"
-Solving Pair: "location" <-> "ubicación"
+Solving Pair: "to argue" <-> "discutir"
+Solving Pair: "to play" <-> "tocar"
+Solving Pair: "false" <-> "falso"
+Solving Pair: "black" <-> "negro"
+Solving Pair: "street" <-> "calle"
+Solving Pair: "princess" <-> "princesa"
+Solving Pair: "beef" <-> "carne de res"
+Solving Pair: "favorite" <-> "favorito"
+Solving Pair: "orange" <-> "naranja"
+Solving Pair: "before" <-> "delante de"
+Solving Pair: "to paint" <-> "pintar"
+Solving Pair: "sad" <-> "triste"
+Solving Pair: "king" <-> "rey"
+Solving Pair: "best friend" <-> "mejor amigo"
+Solving Pair: "actress" <-> "actriz"
+Solving Pair: "first" <-> "primero"
+Solving Pair: "unfriendly" <-> "antipático"
+Solving Pair: "secret" <-> "secreto"
+Solving Pair: "journal" <-> "diario"
+Solving Pair: "clean" <-> "limpio"
+Solving Pair: "to arrive" <-> "llegar"
 Solved 21 tokens.
-XP credited during session (51712 -> 51722). Session complete!
+XP credited during session (51722 -> 51732). Session complete!
 Session loop ended.
-Session end. Streak: 1330, XP: 51712, lastExtended: 2026-11-29
-Post-session streak: 1331, XP: 51722, lastExtended: 2026-11-30
+Session end. Streak: 1331, XP: 51722, lastExtended: 2026-11-30
+Post-session streak: 1331, XP: 51732, lastExtended: 2026-11-30
 ✅ Session credited 10 XP; streak complete for 2026-11-30.
 ```
