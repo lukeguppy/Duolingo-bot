@@ -1,12 +1,12 @@
 # Streak Status
-Last run on: 2026-12-02 14:31:35 UTC
+Last run on: 2026-12-02 17:01:13 UTC
 
 ```
-trackedAt: 2026-12-02T14:31:33.474Z
+trackedAt: 2026-12-02T17:01:10.882Z
 verified: true
 reason: Session credited 10 XP; streak complete for 2026-12-02.
-streak: 1332 -> 1333 (delta 1)
-xp: 51782 -> 51792 (delta 10)
+streak: 1333 -> 1333 (delta 0)
+xp: 51792 -> 51802 (delta 10)
 lastExtendedDate: 2026-12-02
 ```
 
@@ -21,78 +21,70 @@ lastExtendedDate: 2026-12-02
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2372) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:2419) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2372) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:2419) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
 [dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
 Session data captured
+Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
+Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "hair" <-> "pelo"
-Solving Pair: "nephew" <-> "sobrino"
-Solving Pair: "who" <-> "quiénes"
-Solving Pair: "niece" <-> "sobrina"
-Solving Pair: "skinny" <-> "flaco"
+Solving Pair: "strong" <-> "fuerte"
+Solving Pair: "grandparents" <-> "abuelos"
+Solving Pair: "eye" <-> "ojo"
+Solving Pair: "redhead" <-> "pelirrojo"
+Solving Pair: "good-looking" <-> "guapo"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "skinny-challenge-tap-token"
-Solving Self-Match: "design-challenge-tap-token"
-Solving Self-Match: "past-challenge-tap-token"
-Solving Self-Match: "nephew-challenge-tap-token"
-Solving Self-Match: "door-challenge-tap-token"
-Solving Self-Match: "review-challenge-tap-token to"
-Solving Self-Match: "sun-challenge-tap-token"
-Solving Self-Match: "center-challenge-tap-token"
-Solving Self-Match: "niece-challenge-tap-token"
-Solving Self-Match: "who-challenge-tap-token"
-Solving Self-Match: "raise-challenge-tap-token to"
-Solving Self-Match: "hair-challenge-tap-token"
-Solving Self-Match: "being-challenge-tap-token human"
+Solving Self-Match: "woman-challenge-tap-token"
+Solving Self-Match: "strong-challenge-tap-token"
+Solving Self-Match: "redhead-challenge-tap-token"
+Solving Self-Match: "belt-challenge-tap-token"
+Solving Self-Match: "offer-challenge-tap-token to"
+Solving Self-Match: "old-challenge-tap-token"
+Solving Self-Match: "grandparents-challenge-tap-token"
+Solving Self-Match: "Out curiosity-challenge-tap-token of"
+Solving Self-Match: "(she) chose-challenge-tap-token"
+Solving Self-Match: "free-challenge-tap-token"
+Solving Self-Match: "drums-challenge-tap-token"
+Solving Self-Match: "good-looking-challenge-tap-token"
+Solving Self-Match: "eye-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "who" <-> "quiénes"
-Solving Pair: "past" <-> "pasado"
-Solving Pair: "design" <-> "diseño"
-Solving Pair: "door" <-> "puerta"
-Solving Pair: "to review" <-> "repasar"
-Solving Pair: "skinny" <-> "flaco"
-Solving Pair: "niece" <-> "sobrina"
-Solving Pair: "nephew" <-> "sobrino"
-Solving Pair: "wedding" <-> "boda"
-Solving Pair: "rushed" <-> "apurado"
-Solving Pair: "butterfly" <-> "mariposa"
-Solving Pair: "to raise" <-> "criar"
-Solving Pair: "sun" <-> "sol"
-Solving Pair: "human being" <-> "humano"
-Solving Pair: "Mexican" <-> "mexicano"
-Solving Pair: "hair" <-> "pelo"
-Solving Pair: "center" <-> "centro"
-Solving Pair: "shorts" <-> "shorts"
-Solving Pair: "clinic" <-> "clínica"
-Solving Pair: "campus" <-> "campus"
-Solving Pair: "stand" <-> "renunciar"
+Solving Pair: "drums" <-> "batería"
+Solving Pair: "paella" <-> "paella"
+Solving Pair: "have a snack" <-> "merendar"
+Solving Pair: "woman" <-> "mujer"
+Solving Pair: "free" <-> "gratis"
+Solving Pair: "physics" <-> "física"
+Solving Pair: "to see" <-> "ver"
+Solving Pair: "old" <-> "antiguo"
+Solving Pair: "no one" <-> "nadie"
+Solving Pair: "to call" <-> "llamar a"
+Solving Pair: "bothering" <-> "molestar"
+Solving Pair: "redhead" <-> "pelirrojo"
+Solving Pair: "cost" <-> "gasto"
+Solving Pair: "belt" <-> "cinturón"
+Solving Pair: "to offer" <-> "ofrecer"
+Solving Pair: "good-looking" <-> "guapo"
+Solving Pair: "strong" <-> "fuerte"
+Solving Pair: "eye" <-> "ojo"
+Solving Pair: "grandparents" <-> "abuelos"
+Solving Pair: "Out of curiosity" <-> "por curiosidad"
+Solving Pair: "(she) chose" <-> "eligió"
 Solved 21 tokens.
 Challenge type: extendedMatch
-Error in loop: locator.getAttribute: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator('button[data-test*="-challenge-tap-token"]').nth(7)
-
-    at getVisibleTokens (/home/runner/work/Duolingo-bot/Duolingo-bot/src/utils/token.ts:16:29)
-    at async solveMatchChallenge (/home/runner/work/Duolingo-bot/Duolingo-bot/src/utils/solver.ts:43:31)
-    at async solveVisibleTokens (/home/runner/work/Duolingo-bot/Duolingo-bot/src/utils/solver.ts:29:16)
-    at async file:///home/runner/work/Duolingo-bot/Duolingo-bot/src/practice.ts:87:37 {
-  name: 'TimeoutError'
-}
-XP credited during session (51782 -> 51792). Session complete!
+XP credited during session (51792 -> 51802). Session complete!
 Session loop ended.
-Session end. Streak: 1332, XP: 51782, lastExtended: 2026-12-01
-Post-session streak: 1333, XP: 51792, lastExtended: 2026-12-02
+Session end. Streak: 1333, XP: 51792, lastExtended: 2026-12-02
+Post-session streak: 1333, XP: 51802, lastExtended: 2026-12-02
 ✅ Session credited 10 XP; streak complete for 2026-12-02.
 ```
