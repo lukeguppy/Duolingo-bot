@@ -1,12 +1,12 @@
 # Streak Status
-Last run on: 2026-12-04 10:49:00 UTC
+Last run on: 2026-12-04 11:00:59 UTC
 
 ```
-trackedAt: 2026-12-04T10:48:59.023Z
+trackedAt: 2026-12-04T11:00:57.949Z
 verified: true
 reason: Session credited 10 XP; streak complete for 2026-12-04.
-streak: 1334 -> 1335 (delta 1)
-xp: 51862 -> 51872 (delta 10)
+streak: 1335 -> 1335 (delta 0)
+xp: 51872 -> 51882 (delta 10)
 lastExtendedDate: 2026-12-04
 ```
 
@@ -21,68 +21,70 @@ lastExtendedDate: 2026-12-04
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2385) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:2576) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2385) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:2576) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 [dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
 Session data captured
+Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
+Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "have" <-> "tienes"
-Solving Pair: "spicy" <-> "picante"
-Solving Pair: "pepper" <-> "pimienta"
-Solving Pair: "help" <-> "ayuda"
-Solving Pair: "oil" <-> "aceite"
+Solving Pair: "to drive" <-> "manejar"
+Solving Pair: "who" <-> "quién"
+Solving Pair: "between" <-> "entre"
+Solving Pair: "ten" <-> "diez"
+Solving Pair: "harbor" <-> "puerto"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "system-challenge-tap-token"
-Solving Self-Match: "pepper-challenge-tap-token"
-Solving Self-Match: "help-challenge-tap-token"
-Solving Self-Match: "spicy-challenge-tap-token"
-Solving Self-Match: "contacting-challenge-tap-token"
-Solving Self-Match: "click-challenge-tap-token"
-Solving Self-Match: "culture-challenge-tap-token"
-Solving Self-Match: "doesn't matter-challenge-tap-token"
-Solving Self-Match: "oil-challenge-tap-token"
-Solving Self-Match: "sidewalk-challenge-tap-token"
-Solving Self-Match: "have-challenge-tap-token"
-Solving Self-Match: "cold-challenge-tap-token"
-Solving Self-Match: "Sunday-challenge-tap-token"
+Solving Self-Match: "drive-challenge-tap-token to"
+Solving Self-Match: "closet-challenge-tap-token"
+Solving Self-Match: "cosmetic-challenge-tap-token"
+Solving Self-Match: "not-challenge-tap-token"
+Solving Self-Match: "who-challenge-tap-token"
+Solving Self-Match: "huge-challenge-tap-token"
+Solving Self-Match: "ten-challenge-tap-token"
+Solving Self-Match: "between-challenge-tap-token"
+Solving Self-Match: "beard-challenge-tap-token"
+Solving Self-Match: "solve-challenge-tap-token to"
+Solving Self-Match: "novel-challenge-tap-token"
+Solving Self-Match: "pink-challenge-tap-token"
+Solving Self-Match: "harbor-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "river" <-> "río"
-Solving Pair: "horse" <-> "caballo"
-Solving Pair: "temple" <-> "templo"
-Solving Pair: "culture" <-> "cultura"
-Solving Pair: "Sunday" <-> "domingo"
-Solving Pair: "it important that" <-> "es importante que"
-Solving Pair: "at night" <-> "por la noche"
-Solving Pair: "princess" <-> "princesa"
-Solving Pair: "spicy" <-> "picante"
-Solving Pair: "doesn't matter" <-> "no importa"
-Solving Pair: "sidewalk" <-> "acera"
-Solving Pair: "cold" <-> "resfriado"
-Solving Pair: "click" <-> "tronar"
-Solving Pair: "referee" <-> "árbitro"
-Solving Pair: "help" <-> "ayuda"
-Solving Pair: "oil" <-> "aceite"
-Solving Pair: "have" <-> "tienes"
-Solving Pair: "pepper" <-> "pimienta"
-Solving Pair: "smell" <-> "olor"
-Solving Pair: "system" <-> "sistema"
-Solving Pair: "contacting" <-> "contactar"
+Solving Pair: "harbor" <-> "puerto"
+Solving Pair: "twelve" <-> "doce"
+Solving Pair: "cosmetic" <-> "cosmético"
+Solving Pair: "to solve" <-> "solucionar"
+Solving Pair: "novel" <-> "novela"
+Solving Pair: "conditioner" <-> "acondicionador"
+Solving Pair: "ten" <-> "diez"
+Solving Pair: "picnic" <-> "pícnic"
+Solving Pair: "that's right" <-> "así es"
+Solving Pair: "to drive" <-> "manejar"
+Solving Pair: "not" <-> "ni"
+Solving Pair: "pink" <-> "rosa"
+Solving Pair: "closet" <-> "armario"
+Solving Pair: "move" <-> "propongo"
+Solving Pair: "beard" <-> "barba"
+Solving Pair: "huge" <-> "enorme"
+Solving Pair: "chapter" <-> "capítulo"
+Solving Pair: "who" <-> "quién"
+Solving Pair: "between" <-> "entre"
+Solving Pair: "stood" <-> "parado"
+Solving Pair: "normal" <-> "normal"
 Solved 21 tokens.
 Challenge type: extendedMatch
-XP credited during session (51862 -> 51872). Session complete!
+XP credited during session (51872 -> 51882). Session complete!
 Session loop ended.
-Session end. Streak: 1334, XP: 51862, lastExtended: 2026-12-03
-Post-session streak: 1335, XP: 51872, lastExtended: 2026-12-04
+Session end. Streak: 1335, XP: 51872, lastExtended: 2026-12-04
+Post-session streak: 1335, XP: 51882, lastExtended: 2026-12-04
 ✅ Session credited 10 XP; streak complete for 2026-12-04.
 ```
