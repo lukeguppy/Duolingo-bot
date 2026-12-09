@@ -1,13 +1,13 @@
 # Streak Status
-Last run on: 2026-12-08 07:56:20 UTC
+Last run on: 2026-12-09 02:46:28 UTC
 
 ```
-trackedAt: 2026-12-08T07:56:18.730Z
+trackedAt: 2026-12-09T02:46:26.268Z
 verified: true
-reason: Session credited 10 XP; streak complete for 2026-12-08.
-streak: 1339 -> 1339 (delta 0)
-xp: 52042 -> 52052 (delta 10)
-lastExtendedDate: 2026-12-08
+reason: Session credited 10 XP; streak complete for 2026-12-09.
+streak: 1339 -> 1340 (delta 1)
+xp: 52052 -> 52062 (delta 10)
+lastExtendedDate: 2026-12-09
 ```
 
 ## Practice output tail
@@ -21,68 +21,69 @@ lastExtendedDate: 2026-12-08
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2387) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:2574) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2387) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:2574) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
 Session data captured
+Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
+Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "skirt" <-> "falda"
-Solving Pair: "white" <-> "blanco"
-Solving Pair: "shirt" <-> "camisa"
-Solving Pair: "really" <-> "en serio"
-Solving Pair: "cheap" <-> "barato"
+Solving Pair: "belt" <-> "cinturón"
+Solving Pair: "hat" <-> "sombrero"
+Solving Pair: "purse" <-> "bolso"
+Solving Pair: "black" <-> "negro"
+Solving Pair: "suit" <-> "traje"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "someone-challenge-tap-token"
-Solving Self-Match: "really-challenge-tap-token"
-Solving Self-Match: "some-challenge-tap-token"
-Solving Self-Match: "skirt-challenge-tap-token"
-Solving Self-Match: "one-challenge-tap-token"
-Solving Self-Match: "messy-challenge-tap-token"
-Solving Self-Match: "made-challenge-tap-token"
-Solving Self-Match: "white-challenge-tap-token"
-Solving Self-Match: "cheap-challenge-tap-token"
-Solving Self-Match: "five-challenge-tap-token"
-Solving Self-Match: "kilo of-challenge-tap-token"
-Solving Self-Match: "(he) buying-challenge-tap-token is"
-Solving Self-Match: "shirt-challenge-tap-token"
+Solving Self-Match: "before day the yesterday-challenge-tap-token"
+Solving Self-Match: "summer-challenge-tap-token"
+Solving Self-Match: "hat-challenge-tap-token"
+Solving Self-Match: "purse-challenge-tap-token"
+Solving Self-Match: "suspense-challenge-tap-token"
+Solving Self-Match: "suit-challenge-tap-token"
+Solving Self-Match: "black-challenge-tap-token"
+Solving Self-Match: "belt-challenge-tap-token"
+Solving Self-Match: "to walk-challenge-tap-token"
+Solving Self-Match: "eight-challenge-tap-token"
+Solving Self-Match: "town-challenge-tap-token"
+Solving Self-Match: "July-challenge-tap-token"
+Solving Self-Match: "give-challenge-tap-token to"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "shirt" <-> "camisa"
-Solving Pair: "really" <-> "en serio"
-Solving Pair: "virus" <-> "virus"
-Solving Pair: "volume" <-> "volumen"
-Solving Pair: "cheap" <-> "barato"
-Solving Pair: "soon" <-> "pronto"
-Solving Pair: "kilo of" <-> "kilo de"
-Solving Pair: "stained" <-> "manchado"
-Solving Pair: "pain" <-> "dolor"
-Solving Pair: "someone" <-> "alguien"
-Solving Pair: "sincere" <-> "sincero"
-Solving Pair: "messy" <-> "desordenado"
-Solving Pair: "(he) is buying" <-> "compra"
-Solving Pair: "skirt" <-> "falda"
-Solving Pair: "white" <-> "blanco"
-Solving Pair: "five" <-> "cinco"
-Solving Pair: "made" <-> "inventar"
-Solving Pair: "some" <-> "algunas"
-Solving Pair: "one" <-> "uno"
-Solving Pair: "ring" <-> "anillo"
-Solving Pair: "annual" <-> "anual"
+Solving Pair: "belt" <-> "cinturón"
+Solving Pair: "purse" <-> "bolso"
+Solving Pair: "suit" <-> "traje"
+Solving Pair: "summer" <-> "verano"
+Solving Pair: "moment" <-> "momento"
+Solving Pair: "to give" <-> "dar"
+Solving Pair: "hat" <-> "sombrero"
+Solving Pair: "airport" <-> "aeropuerto"
+Solving Pair: "step" <-> "paso"
+Solving Pair: "town" <-> "pueblo"
+Solving Pair: "July" <-> "julio"
+Solving Pair: "processed" <-> "procesado"
+Solving Pair: "suspense" <-> "suspenso"
+Solving Pair: "closet" <-> "armario"
+Solving Pair: "eight" <-> "ocho"
+Solving Pair: "the day before yesterday" <-> "anteayer"
+Solving Pair: "to walk" <-> "pasear"
+Solving Pair: "let's" <-> "vamos"
+Solving Pair: "black" <-> "negro"
+Solving Pair: "karaoke" <-> "karaoke"
+Solving Pair: "noise" <-> "ruido"
 Solved 21 tokens.
-Challenge type: extendedMatch
-XP credited during session (52042 -> 52052). Session complete!
+XP credited during session (52052 -> 52062). Session complete!
 Session loop ended.
-Session end. Streak: 1339, XP: 52042, lastExtended: 2026-12-08
-Post-session streak: 1339, XP: 52052, lastExtended: 2026-12-08
-✅ Session credited 10 XP; streak complete for 2026-12-08.
+Session end. Streak: 1339, XP: 52052, lastExtended: 2026-12-08
+Post-session streak: 1340, XP: 52062, lastExtended: 2026-12-09
+✅ Session credited 10 XP; streak complete for 2026-12-09.
 ```
