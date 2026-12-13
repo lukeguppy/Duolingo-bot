@@ -1,12 +1,12 @@
 # Streak Status
-Last run on: 2026-12-13 09:37:51 UTC
+Last run on: 2026-12-13 09:50:32 UTC
 
 ```
-trackedAt: 2026-12-13T09:37:49.637Z
+trackedAt: 2026-12-13T09:50:30.714Z
 verified: true
-reason: Session credited 10 XP; streak complete for 2026-12-13.
+reason: Session credited 20 XP; streak complete for 2026-12-13.
 streak: 1344 -> 1344 (delta 0)
-xp: 52222 -> 52232 (delta 10)
+xp: 52232 -> 52252 (delta 20)
 lastExtendedDate: 2026-12-13
 ```
 
@@ -21,70 +21,67 @@ lastExtendedDate: 2026-12-13
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2382) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:3173) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2382) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:3173) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
 Session data captured
-Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
-Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "to walk" <-> "caminar"
-Solving Pair: "because" <-> "porque"
-Solving Pair: "to rest" <-> "descansar"
-Solving Pair: "always" <-> "siempre"
-Solving Pair: "neighbor" <-> "vecino"
+Solving Pair: "coach" <-> "entrenador"
+Solving Pair: "honestly" <-> "honestamente"
+Solving Pair: "baseball" <-> "béisbol"
+Solving Pair: "lazy" <-> "perezoso"
+Solving Pair: "they" <-> "ellos"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "always-challenge-tap-token"
-Solving Self-Match: "because-challenge-tap-token"
-Solving Self-Match: "rest-challenge-tap-token to"
-Solving Self-Match: "fry-challenge-tap-token to"
-Solving Self-Match: "to walk-challenge-tap-token"
-Solving Self-Match: "schedule-challenge-tap-token"
-Solving Self-Match: "temporary-challenge-tap-token"
-Solving Self-Match: "thing-challenge-tap-token"
-Solving Self-Match: "girlfriend-challenge-tap-token"
-Solving Self-Match: "glasses-challenge-tap-token"
-Solving Self-Match: "sell-challenge-tap-token to"
-Solving Self-Match: "neighbor-challenge-tap-token"
-Solving Self-Match: "feather-challenge-tap-token"
+Solving Self-Match: "lazy-challenge-tap-token"
+Solving Self-Match: "how-challenge-tap-token"
+Solving Self-Match: "felt-challenge-tap-token"
+Solving Self-Match: "coach-challenge-tap-token"
+Solving Self-Match: "no one-challenge-tap-token"
+Solving Self-Match: "on us-challenge-tap-token"
+Solving Self-Match: "healthy-challenge-tap-token"
+Solving Self-Match: "they-challenge-tap-token"
+Solving Self-Match: "message-challenge-tap-token"
+Solving Self-Match: "origin-challenge-tap-token"
+Solving Self-Match: "baseball-challenge-tap-token"
+Solving Self-Match: "scientist-challenge-tap-token"
+Solving Self-Match: "honestly-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "patio" <-> "patio"
-Solving Pair: "to sell" <-> "vender"
-Solving Pair: "computer science" <-> "informática"
-Solving Pair: "every" <-> "todos"
-Solving Pair: "aspirin" <-> "aspirina"
-Solving Pair: "glasses" <-> "lentes"
-Solving Pair: "to walk" <-> "caminar"
-Solving Pair: "girlfriend" <-> "novia"
-Solving Pair: "caught" <-> "entender"
-Solving Pair: "because" <-> "porque"
-Solving Pair: "thing" <-> "cosa"
-Solving Pair: "neighbor" <-> "vecino"
-Solving Pair: "cultural" <-> "cultural"
-Solving Pair: "always" <-> "siempre"
-Solving Pair: "to rest" <-> "descansar"
-Solving Pair: "schedule" <-> "horario"
-Solving Pair: "fabric" <-> "tela"
-Solving Pair: "feather" <-> "pluma"
-Solving Pair: "to fry" <-> "freír"
-Solving Pair: "grandma" <-> "abuelita"
-Solving Pair: "temporary" <-> "temporal"
+Solving Pair: "they" <-> "ellos"
+Solving Pair: "six" <-> "seis"
+Solving Pair: "message" <-> "mensaje"
+Solving Pair: "scientist" <-> "científico"
+Solving Pair: "felt" <-> "me sentí"
+Solving Pair: "tell" <-> "dígale"
+Solving Pair: "coach" <-> "entrenador"
+Solving Pair: "healthy" <-> "sano"
+Solving Pair: "no one" <-> "nadie"
+Solving Pair: "advantage" <-> "ventaja"
+Solving Pair: "origin" <-> "origen"
+Solving Pair: "page" <-> "página"
+Solving Pair: "on us" <-> "se nos"
+Solving Pair: "baseball" <-> "béisbol"
+Solving Pair: "hold" <-> "cargar"
+Solving Pair: "right away" <-> "ya mismo"
+Solving Pair: "good looking" <-> "atractivo"
+Solving Pair: "honestly" <-> "honestamente"
+Solving Pair: "lazy" <-> "perezoso"
+Solving Pair: "lamb" <-> "cordero"
+Solving Pair: "how" <-> "cómo"
 Solved 21 tokens.
-Challenge type: extendedMatch
-XP credited during session (52222 -> 52232). Session complete!
+XP credited during session (52232 -> 52252). Session complete!
 Session loop ended.
-Session end. Streak: 1344, XP: 52222, lastExtended: 2026-12-13
-Post-session streak: 1344, XP: 52232, lastExtended: 2026-12-13
-✅ Session credited 10 XP; streak complete for 2026-12-13.
+Session end. Streak: 1344, XP: 52232, lastExtended: 2026-12-13
+Post-session streak: 1344, XP: 52252, lastExtended: 2026-12-13
+✅ Session credited 20 XP; streak complete for 2026-12-13.
 ```
