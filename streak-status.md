@@ -1,13 +1,13 @@
 # Streak Status
-Last run on: 2026-12-20 20:37:28 UTC
+Last run on: 2026-12-21 00:42:23 UTC
 
 ```
-trackedAt: 2026-12-20T20:37:26.965Z
+trackedAt: 2026-12-21T00:42:21.864Z
 verified: true
-reason: Session credited 10 XP; streak complete for 2026-12-20.
-streak: 1351 -> 1351 (delta 0)
-xp: 52721 -> 52731 (delta 10)
-lastExtendedDate: 2026-12-20
+reason: Session credited 10 XP; streak complete for 2026-12-21.
+streak: 1351 -> 1352 (delta 1)
+xp: 52731 -> 52741 (delta 10)
+lastExtendedDate: 2026-12-21
 ```
 
 ## Practice output tail
@@ -21,14 +21,14 @@ lastExtendedDate: 2026-12-20
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2293) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:3098) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2293) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:3098) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
@@ -36,54 +36,55 @@ Session data captured
 Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
 Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "shy" <-> "tímido"
-Solving Pair: "uncle" <-> "tío"
-Solving Pair: "grandfather" <-> "abuelo"
-Solving Pair: "aunt" <-> "tía"
-Solving Pair: "coworker" <-> "compañero de trabajo"
+Solving Pair: "only" <-> "solamente"
+Solving Pair: "daughter" <-> "hija"
+Solving Pair: "sister" <-> "hermana"
+Solving Pair: "actually" <-> "en realidad"
+Solving Pair: "friend" <-> "amigo"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "uncle-challenge-tap-token"
-Solving Self-Match: "grandfather-challenge-tap-token"
-Solving Self-Match: "move-challenge-tap-token"
-Solving Self-Match: "competition-challenge-tap-token"
-Solving Self-Match: "coworker-challenge-tap-token"
-Solving Self-Match: "shy-challenge-tap-token"
-Solving Self-Match: "character-challenge-tap-token"
-Solving Self-Match: "entrance-challenge-tap-token"
-Solving Self-Match: "in particular-challenge-tap-token"
-Solving Self-Match: "aunt-challenge-tap-token"
-Solving Self-Match: "guest-challenge-tap-token"
-Solving Self-Match: "at sign-challenge-tap-token"
-Solving Self-Match: "show-challenge-tap-token to"
+Solving Self-Match: "center-challenge-tap-token"
+Solving Self-Match: "solution-challenge-tap-token"
+Solving Self-Match: "tell-challenge-tap-token"
+Solving Self-Match: "actually-challenge-tap-token"
+Solving Self-Match: "athletic-challenge-tap-token"
+Solving Self-Match: "sister-challenge-tap-token"
+Solving Self-Match: "friend-challenge-tap-token"
+Solving Self-Match: "buy-challenge-tap-token"
+Solving Self-Match: "trail-challenge-tap-token"
+Solving Self-Match: "mystery-challenge-tap-token"
+Solving Self-Match: "daughter-challenge-tap-token"
+Solving Self-Match: "boiled-challenge-tap-token"
+Solving Self-Match: "only-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "aunt" <-> "tía"
-Solving Pair: "goal" <-> "gol"
-Solving Pair: "skipping" <-> "faltar"
-Solving Pair: "competition" <-> "competencia"
-Solving Pair: "character" <-> "carácter"
-Solving Pair: "who" <-> "quién"
-Solving Pair: "a quarter past" <-> "y cuarto"
-Solving Pair: "to show" <-> "mostrar"
-Solving Pair: "uncle" <-> "tío"
-Solving Pair: "coworker" <-> "compañero de trabajo"
-Solving Pair: "grandfather" <-> "abuelo"
-Solving Pair: "at sign" <-> "arroba"
-Solving Pair: "in particular" <-> "en particular"
-Solving Pair: "mango" <-> "mango"
-Solving Pair: "move" <-> "instalar"
-Solving Pair: "lazy" <-> "perezoso"
-Solving Pair: "guest" <-> "invitado"
-Solving Pair: "entrance" <-> "entrada"
-Solving Pair: "shy" <-> "tímido"
-Solving Pair: "informed" <-> "enterado"
-Solving Pair: "(I) left" <-> "fui"
+Solving Pair: "buy" <-> "compremos"
+Solving Pair: "tell" <-> "dígale"
+Solving Pair: "only" <-> "solamente"
+Solving Pair: "anymore" <-> "ya"
+Solving Pair: "sister" <-> "hermana"
+Solving Pair: "college" <-> "instituto"
+Solving Pair: "mystery" <-> "misterio"
+Solving Pair: "accent" <-> "acento"
+Solving Pair: "ah" <-> "ah"
+Solving Pair: "friend" <-> "amigo"
+Solving Pair: "daughter" <-> "hija"
+Solving Pair: "trail" <-> "sendero"
+Solving Pair: "solution" <-> "solución"
+Solving Pair: "to skate" <-> "patinar"
+Solving Pair: "boiled" <-> "hervido"
+Solving Pair: "actually" <-> "en realidad"
+Solving Pair: "dark" <-> "oscuro"
+Solving Pair: "center" <-> "centro"
+Solving Pair: "fast" <-> "rápido"
+Solving Pair: "athletic" <-> "atlético"
+Solving Pair: "fourteen" <-> "catorce"
 Solved 21 tokens.
-XP credited during session (52721 -> 52731). Session complete!
+Challenge type: extendedMatch
+XP credited during session (52731 -> 52741). Session complete!
 Session loop ended.
-Session end. Streak: 1351, XP: 52721, lastExtended: 2026-12-20
-Post-session streak: 1351, XP: 52731, lastExtended: 2026-12-20
-✅ Session credited 10 XP; streak complete for 2026-12-20.
+Session end. Streak: 1351, XP: 52731, lastExtended: 2026-12-20
+Post-session streak: 1352, XP: 52741, lastExtended: 2026-12-21
+✅ Session credited 10 XP; streak complete for 2026-12-21.
 ```
