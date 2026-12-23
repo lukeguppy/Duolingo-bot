@@ -1,12 +1,12 @@
 # Streak Status
-Last run on: 2026-12-23 01:43:03 UTC
+Last run on: 2026-12-23 02:11:54 UTC
 
 ```
-trackedAt: 2026-12-23T01:43:01.718Z
+trackedAt: 2026-12-23T02:11:52.842Z
 verified: true
 reason: Session credited 10 XP; streak complete for 2026-12-23.
-streak: 1353 -> 1354 (delta 1)
-xp: 52851 -> 52861 (delta 10)
+streak: 1354 -> 1354 (delta 0)
+xp: 52861 -> 52871 (delta 10)
 lastExtendedDate: 2026-12-23
 ```
 
@@ -21,69 +21,69 @@ lastExtendedDate: 2026-12-23
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2272) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:2290) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2272) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:2290) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
 [dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
 Session data captured
 Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
+Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "please" <-> "por favor"
-Solving Pair: "coffee" <-> "café"
-Solving Pair: "tea" <-> "té"
-Solving Pair: "art history" <-> "historia del arte"
-Solving Pair: "ballet" <-> "ballet"
+Solving Pair: "with what" <-> "con qué"
+Solving Pair: "anywhere" <-> "en ninguna parte"
+Solving Pair: "little by little" <-> "poco a poco"
+Solving Pair: "environment" <-> "medio ambiente"
+Solving Pair: "generally" <-> "por lo general"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "chapter-challenge-tap-token"
-Solving Self-Match: "coffee-challenge-tap-token"
-Solving Self-Match: "beauty-challenge-tap-token"
-Solving Self-Match: "tea-challenge-tap-token"
-Solving Self-Match: "immigration-challenge-tap-token"
-Solving Self-Match: "please-challenge-tap-token"
-Solving Self-Match: "kind-challenge-tap-token"
-Solving Self-Match: "boot-challenge-tap-token"
-Solving Self-Match: "I'm translating-challenge-tap-token"
-Solving Self-Match: "pocket-challenge-tap-token"
-Solving Self-Match: "ballet-challenge-tap-token"
-Solving Self-Match: "art history-challenge-tap-token"
-Solving Self-Match: "fear-challenge-tap-token"
+Solving Self-Match: "lazy-challenge-tap-token"
+Solving Self-Match: "by little little-challenge-tap-token"
+Solving Self-Match: "because-challenge-tap-token"
+Solving Self-Match: "skinny-challenge-tap-token"
+Solving Self-Match: "environment-challenge-tap-token"
+Solving Self-Match: "alarm-challenge-tap-token"
+Solving Self-Match: "anywhere-challenge-tap-token"
+Solving Self-Match: "design-challenge-tap-token"
+Solving Self-Match: "generally-challenge-tap-token"
+Solving Self-Match: "what-challenge-tap-token with"
+Solving Self-Match: "rainy-challenge-tap-token"
+Solving Self-Match: "country's-challenge-tap-token"
+Solving Self-Match: "u-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "candle" <-> "vela"
-Solving Pair: "pocket" <-> "bolsillo"
-Solving Pair: "resounding" <-> "total"
-Solving Pair: "immigration" <-> "inmigración"
-Solving Pair: "chubby" <-> "redondo"
-Solving Pair: "please" <-> "por favor"
-Solving Pair: "chapter" <-> "capítulo"
-Solving Pair: "wifi" <-> "wifi"
-Solving Pair: "coast" <-> "costa"
-Solving Pair: "boot" <-> "bota"
-Solving Pair: "fear" <-> "miedo"
-Solving Pair: "coffee" <-> "café"
-Solving Pair: "nuts" <-> "fruto seco"
-Solving Pair: "beauty" <-> "belleza"
-Solving Pair: "art history" <-> "historia del arte"
-Solving Pair: "tea" <-> "té"
-Solving Pair: "kind" <-> "estilo"
-Solving Pair: "tall" <-> "alto"
-Solving Pair: "pay to me" <-> "préstame"
-Solving Pair: "ballet" <-> "ballet"
-Solving Pair: "I'm translating" <-> "traduzco"
+Solving Pair: "with what" <-> "con qué"
+Solving Pair: "generally" <-> "por lo general"
+Solving Pair: "rainy" <-> "lluvioso"
+Solving Pair: "sand" <-> "arena"
+Solving Pair: "oil" <-> "aceite"
+Solving Pair: "shelf" <-> "estante"
+Solving Pair: "skinny" <-> "flaco"
+Solving Pair: "some" <-> "algunas"
+Solving Pair: "(I/he/she/it/you) was/were giving" <-> "daba"
+Solving Pair: "country's" <-> "de"
+Solving Pair: "little by little" <-> "poco a poco"
+Solving Pair: "garlic" <-> "ajo"
+Solving Pair: "go" <-> "continuar"
+Solving Pair: "because" <-> "que"
+Solving Pair: "alarm" <-> "alarma"
+Solving Pair: "dragon" <-> "dragón"
+Solving Pair: "lazy" <-> "perezoso"
+Solving Pair: "anywhere" <-> "en ninguna parte"
+Solving Pair: "environment" <-> "medio ambiente"
+Solving Pair: "design" <-> "diseño"
+Solving Pair: "u" <-> "u"
 Solved 21 tokens.
-Challenge type: extendedMatch
-XP credited during session (52851 -> 52861). Session complete!
+XP credited during session (52861 -> 52871). Session complete!
 Session loop ended.
-Session end. Streak: 1353, XP: 52851, lastExtended: 2026-12-22
-Post-session streak: 1354, XP: 52861, lastExtended: 2026-12-23
+Session end. Streak: 1354, XP: 52861, lastExtended: 2026-12-23
+Post-session streak: 1354, XP: 52871, lastExtended: 2026-12-23
 ✅ Session credited 10 XP; streak complete for 2026-12-23.
 ```
