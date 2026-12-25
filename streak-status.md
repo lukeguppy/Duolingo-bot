@@ -1,13 +1,13 @@
 # Streak Status
-Last run on: 2026-12-24 22:04:00 UTC
+Last run on: 2026-12-25 01:44:58 UTC
 
 ```
-trackedAt: 2026-12-24T22:03:57.763Z
+trackedAt: 2026-12-25T01:44:55.734Z
 verified: true
-reason: Session credited 10 XP; streak complete for 2026-12-24.
-streak: 1355 -> 1355 (delta 0)
-xp: 52921 -> 52931 (delta 10)
-lastExtendedDate: 2026-12-24
+reason: Session credited 10 XP; streak complete for 2026-12-25.
+streak: 1355 -> 1356 (delta 1)
+xp: 52931 -> 52941 (delta 10)
+lastExtendedDate: 2026-12-25
 ```
 
 ## Practice output tail
@@ -21,14 +21,14 @@ lastExtendedDate: 2026-12-24
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2307) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:2297) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2307) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:2297) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
@@ -36,55 +36,55 @@ Session data captured
 Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
 Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "the same" <-> "lo mismo"
-Solving Pair: "against" <-> "en contra de"
-Solving Pair: "the opposite" <-> "lo contrario"
-Solving Pair: "as always" <-> "como siempre"
-Solving Pair: "for love" <-> "por amor"
+Solving Pair: "before" <-> "anteriormente"
+Solving Pair: "humidity" <-> "humedad"
+Solving Pair: "savings" <-> "ahorros"
+Solving Pair: "hand" <-> "la mano"
+Solving Pair: "at any moment" <-> "en cualquier momento"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "opposite-challenge-tap-token the"
-Solving Self-Match: "for love-challenge-tap-token"
-Solving Self-Match: "cold-challenge-tap-token"
-Solving Self-Match: "Tuesday-challenge-tap-token"
-Solving Self-Match: "material-challenge-tap-token"
-Solving Self-Match: "against-challenge-tap-token"
-Solving Self-Match: "average-challenge-tap-token"
-Solving Self-Match: "how's-challenge-tap-token"
-Solving Self-Match: "face-challenge-tap-token"
-Solving Self-Match: "tomorrow-challenge-tap-token"
-Solving Self-Match: "take-challenge-tap-token to"
-Solving Self-Match: "always-challenge-tap-token as"
-Solving Self-Match: "same-challenge-tap-token the"
+Solving Self-Match: "any at moment-challenge-tap-token"
+Solving Self-Match: "tent-challenge-tap-token"
+Solving Self-Match: "savings-challenge-tap-token"
+Solving Self-Match: "victim-challenge-tap-token"
+Solving Self-Match: "hand-challenge-tap-token"
+Solving Self-Match: "(I) left-challenge-tap-token"
+Solving Self-Match: "fire-challenge-tap-token"
+Solving Self-Match: "corrupt-challenge-tap-token"
+Solving Self-Match: "before-challenge-tap-token"
+Solving Self-Match: "field-challenge-tap-token"
+Solving Self-Match: "humidity-challenge-tap-token"
+Solving Self-Match: "natural-challenge-tap-token"
+Solving Self-Match: "while-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "cold" <-> "frío"
-Solving Pair: "tomorrow" <-> "mañana"
-Solving Pair: "embassy" <-> "embajada"
-Solving Pair: "average" <-> "mediano"
-Solving Pair: "cereal" <-> "cereal"
-Solving Pair: "the same" <-> "lo mismo"
-Solving Pair: "how's" <-> "cómo está"
-Solving Pair: "material" <-> "material"
-Solving Pair: "face" <-> "cara"
-Solving Pair: "computer" <-> "computadora"
-Solving Pair: "to take" <-> "tomar"
-Solving Pair: "as always" <-> "como siempre"
-Solving Pair: "against" <-> "en contra de"
-Solving Pair: "Tuesday" <-> "martes"
-Solving Pair: "sixty" <-> "sesenta"
-Solving Pair: "kilo" <-> "kilo"
-Solving Pair: "for love" <-> "por amor"
-Solving Pair: "case" <-> "cajón"
-Solving Pair: "the opposite" <-> "lo contrario"
-Solving Pair: "poem" <-> "poema"
-Solving Pair: "solution" <-> "solución"
+Solving Pair: "hand" <-> "la mano"
+Solving Pair: "bouquet" <-> "ramo"
+Solving Pair: "brush" <-> "cepillarse"
+Solving Pair: "field" <-> "cancha"
+Solving Pair: "natural" <-> "natural"
+Solving Pair: "humidity" <-> "humedad"
+Solving Pair: "victim" <-> "víctima"
+Solving Pair: "while" <-> "rato"
+Solving Pair: "fire" <-> "fuego"
+Solving Pair: "cellphone" <-> "celular"
+Solving Pair: "contacts" <-> "conexión"
+Solving Pair: "savings" <-> "ahorros"
+Solving Pair: "at any moment" <-> "en cualquier momento"
+Solving Pair: "corrupt" <-> "corrupto"
+Solving Pair: "fifth" <-> "quinto"
+Solving Pair: "Brazilian" <-> "brasileño"
+Solving Pair: "taco" <-> "taco"
+Solving Pair: "(I) left" <-> "fui"
+Solving Pair: "before" <-> "anteriormente"
+Solving Pair: "careful" <-> "cuidado"
+Solving Pair: "tent" <-> "carpa"
 Solved 21 tokens.
 Challenge type: extendedMatch
-XP credited during session (52921 -> 52931). Session complete!
+XP credited during session (52931 -> 52941). Session complete!
 Session loop ended.
-Session end. Streak: 1355, XP: 52921, lastExtended: 2026-12-24
-Post-session streak: 1355, XP: 52931, lastExtended: 2026-12-24
-✅ Session credited 10 XP; streak complete for 2026-12-24.
+Session end. Streak: 1355, XP: 52931, lastExtended: 2026-12-24
+Post-session streak: 1356, XP: 52941, lastExtended: 2026-12-25
+✅ Session credited 10 XP; streak complete for 2026-12-25.
 ```
