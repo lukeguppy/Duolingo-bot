@@ -1,12 +1,12 @@
 # Streak Status
-Last run on: 2026-12-26 01:42:32 UTC
+Last run on: 2026-12-26 02:15:24 UTC
 
 ```
-trackedAt: 2026-12-26T01:42:31.068Z
+trackedAt: 2026-12-26T02:15:23.095Z
 verified: true
 reason: Session credited 10 XP; streak complete for 2026-12-26.
-streak: 1356 -> 1357 (delta 1)
-xp: 52971 -> 52981 (delta 10)
+streak: 1357 -> 1357 (delta 0)
+xp: 52981 -> 52991 (delta 10)
 lastExtendedDate: 2026-12-26
 ```
 
@@ -21,14 +21,14 @@ lastExtendedDate: 2026-12-26
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2507) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:2270) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2507) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:2270) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
 [dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
@@ -36,54 +36,55 @@ Session data captured
 Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
 Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "the other day" <-> "el otro día"
-Solving Pair: "driver's license" <-> "licencia de conducir"
-Solving Pair: "traffic" <-> "tránsito"
-Solving Pair: "suspense" <-> "suspenso"
-Solving Pair: "location" <-> "ubicación"
+Solving Pair: "housework" <-> "tareas domésticas"
+Solving Pair: "dark" <-> "oscuridad"
+Solving Pair: "everywhere" <-> "por todas partes"
+Solving Pair: "since" <-> "desde que"
+Solving Pair: "on vacation" <-> "de vacaciones"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "future-challenge-tap-token"
-Solving Self-Match: "throw-challenge-tap-token to"
-Solving Self-Match: "suspense-challenge-tap-token"
-Solving Self-Match: "driver's license-challenge-tap-token"
-Solving Self-Match: "alone-challenge-tap-token"
-Solving Self-Match: "pizzeria-challenge-tap-token"
-Solving Self-Match: "soft-challenge-tap-token"
-Solving Self-Match: "day-challenge-tap-token other the"
-Solving Self-Match: "accident-challenge-tap-token by"
-Solving Self-Match: "location-challenge-tap-token"
-Solving Self-Match: "traffic-challenge-tap-token"
-Solving Self-Match: "hoop-challenge-tap-token"
-Solving Self-Match: "are celebrated-challenge-tap-token"
+Solving Self-Match: "watermelons-challenge-tap-token"
+Solving Self-Match: "housework-challenge-tap-token"
+Solving Self-Match: "routine-challenge-tap-token"
+Solving Self-Match: "arrival-challenge-tap-token"
+Solving Self-Match: "a little-challenge-tap-token"
+Solving Self-Match: "since-challenge-tap-token"
+Solving Self-Match: "show-challenge-tap-token to"
+Solving Self-Match: "other-challenge-tap-token"
+Solving Self-Match: "wait-challenge-tap-token"
+Solving Self-Match: "everywhere-challenge-tap-token"
+Solving Self-Match: "field-challenge-tap-token"
+Solving Self-Match: "dark-challenge-tap-token"
+Solving Self-Match: "on vacation-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "soft" <-> "suave"
-Solving Pair: "hoop" <-> "aro"
-Solving Pair: "goalkeeper" <-> "portero"
-Solving Pair: "(to) replace" <-> "reemplazar"
-Solving Pair: "driver's license" <-> "licencia de conducir"
-Solving Pair: "never again" <-> "nunca más"
-Solving Pair: "pizzeria" <-> "pizzería"
-Solving Pair: "alone" <-> "solo"
-Solving Pair: "are celebrated" <-> "se celebran"
-Solving Pair: "by accident" <-> "sin querer"
-Solving Pair: "November" <-> "noviembre"
-Solving Pair: "suspense" <-> "suspenso"
-Solving Pair: "location" <-> "ubicación"
-Solving Pair: "advice" <-> "consejo"
-Solving Pair: "the other day" <-> "el otro día"
-Solving Pair: "flight" <-> "vuelo"
-Solving Pair: "bargain" <-> "ganga"
-Solving Pair: "to throw" <-> "tirar"
-Solving Pair: "traffic" <-> "tránsito"
-Solving Pair: "to train" <-> "entrenar"
-Solving Pair: "future" <-> "futuro"
+Solving Pair: "a little" <-> "poco"
+Solving Pair: "routine" <-> "rutina"
+Solving Pair: "to show" <-> "enseñar"
+Solving Pair: "holiday" <-> "feriado"
+Solving Pair: "Russian" <-> "ruso"
+Solving Pair: "wait" <-> "espera"
+Solving Pair: "special" <-> "especial"
+Solving Pair: "housework" <-> "tareas domésticas"
+Solving Pair: "arrival" <-> "llegada"
+Solving Pair: "toast" <-> "tostada"
+Solving Pair: "field" <-> "campo"
+Solving Pair: "have been (since)" <-> "estamos"
+Solving Pair: "millionaire" <-> "millonario"
+Solving Pair: "December" <-> "diciembre"
+Solving Pair: "dark" <-> "oscuridad"
+Solving Pair: "on vacation" <-> "de vacaciones"
+Solving Pair: "everywhere" <-> "por todas partes"
+Solving Pair: "since" <-> "desde que"
+Solving Pair: "other" <-> "demás"
+Solving Pair: "watermelons" <-> "sandías"
+Solving Pair: "Mr." <-> "señor"
 Solved 21 tokens.
-XP credited during session (52971 -> 52981). Session complete!
+Challenge type: extendedMatch
+XP credited during session (52981 -> 52991). Session complete!
 Session loop ended.
-Session end. Streak: 1356, XP: 52971, lastExtended: 2026-12-25
-Post-session streak: 1357, XP: 52981, lastExtended: 2026-12-26
+Session end. Streak: 1357, XP: 52981, lastExtended: 2026-12-26
+Post-session streak: 1357, XP: 52991, lastExtended: 2026-12-26
 ✅ Session credited 10 XP; streak complete for 2026-12-26.
 ```
