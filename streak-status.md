@@ -1,13 +1,13 @@
 # Streak Status
-Last run on: 2026-12-29 22:45:42 UTC
+Last run on: 2026-12-30 02:11:55 UTC
 
 ```
-trackedAt: 2026-12-29T22:45:41.269Z
+trackedAt: 2026-12-30T02:11:53.179Z
 verified: true
-reason: Session credited 10 XP; streak complete for 2026-12-29.
-streak: 1360 -> 1360 (delta 0)
-xp: 53156 -> 53166 (delta 10)
-lastExtendedDate: 2026-12-29
+reason: Session credited 10 XP; streak complete for 2026-12-30.
+streak: 1360 -> 1361 (delta 1)
+xp: 53166 -> 53176 (delta 10)
+lastExtendedDate: 2026-12-30
 ```
 
 ## Practice output tail
@@ -21,14 +21,14 @@ lastExtendedDate: 2026-12-29
 > duolingo-bot@1.0.0 exec-script /home/runner/work/Duolingo-bot/Duolingo-bot
 > node --loader ts-node/esm --experimental-specifier-resolution=node src/practice.ts
 
-(node:2317) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+(node:2510) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
 --import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("ts-node/esm", pathToFileURL("./"));'
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2317) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(node:2510) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
-[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
-[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
 Starting practice session...
 Navigating to Words lesson...
 Clicking Start button...
@@ -36,55 +36,55 @@ Session data captured
 Idle iteration 25: url=https://www.duolingo.com/practice-hub/words/practice
 Idle iteration 50: url=https://www.duolingo.com/practice-hub/words/practice
 Challenge type: match
-Solving Pair: "manager" <-> "encargado"
-Solving Pair: "indeed" <-> "efectivamente"
-Solving Pair: "ahead" <-> "adelante"
-Solving Pair: "as much as" <-> "tanto como"
-Solving Pair: "cheers" <-> "chin chin"
+Solving Pair: "in total" <-> "en total"
+Solving Pair: "three hundred" <-> "trescientos"
+Solving Pair: "be possible" <-> "es posible"
+Solving Pair: "that is to say" <-> "es decir"
+Solving Pair: "jazz" <-> "jazz"
 Solved 5 tokens.
 Challenge type: extendedListenMatch
-Solving Self-Match: "plan-challenge-tap-token to"
-Solving Self-Match: "city-challenge-tap-token"
-Solving Self-Match: "cross-challenge-tap-token"
-Solving Self-Match: "multiply-challenge-tap-token"
-Solving Self-Match: "manager-challenge-tap-token"
-Solving Self-Match: "hockey-challenge-tap-token"
-Solving Self-Match: "as as-challenge-tap-token much"
-Solving Self-Match: "decade-challenge-tap-token"
-Solving Self-Match: "suspense-challenge-tap-token"
-Solving Self-Match: "ahead-challenge-tap-token"
-Solving Self-Match: "cheers-challenge-tap-token"
-Solving Self-Match: "shampoo-challenge-tap-token"
-Solving Self-Match: "indeed-challenge-tap-token"
+Solving Self-Match: "in total-challenge-tap-token"
+Solving Self-Match: "be possible-challenge-tap-token"
+Solving Self-Match: "study-challenge-tap-token"
+Solving Self-Match: "is say-challenge-tap-token that to"
+Solving Self-Match: "talent-challenge-tap-token"
+Solving Self-Match: "tomato-challenge-tap-token"
+Solving Self-Match: "bookcase-challenge-tap-token"
+Solving Self-Match: "while-challenge-tap-token"
+Solving Self-Match: "offer-challenge-tap-token to"
+Solving Self-Match: "leading-challenge-tap-token"
+Solving Self-Match: "jazz-challenge-tap-token"
+Solving Self-Match: "hundred-challenge-tap-token three"
+Solving Self-Match: "parsley-challenge-tap-token"
 No active tokens found
 Solved 13 tokens.
 Challenge type: extendedMatch
-Solving Pair: "ahead" <-> "adelante"
-Solving Pair: "as much as" <-> "tanto como"
-Solving Pair: "option" <-> "opción"
-Solving Pair: "arts" <-> "cultura"
-Solving Pair: "aspirin" <-> "aspirina"
-Solving Pair: "cross" <-> "cruce"
-Solving Pair: "decade" <-> "década"
-Solving Pair: "to plan" <-> "planear"
-Solving Pair: "purse" <-> "bolso"
-Solving Pair: "gold" <-> "de oro"
-Solving Pair: "indeed" <-> "efectivamente"
-Solving Pair: "to beat" <-> "batir"
-Solving Pair: "cheers" <-> "chin chin"
-Solving Pair: "suspense" <-> "suspenso"
-Solving Pair: "shampoo" <-> "champú"
-Solving Pair: "multiply" <-> "multiplicar"
-Solving Pair: "manager" <-> "encargado"
-Solving Pair: "hockey" <-> "hockey"
-Solving Pair: "spice" <-> "especia"
-Solving Pair: "city" <-> "ciudad"
-Solving Pair: "toothpaste" <-> "pasta de dientes"
+Solving Pair: "younger" <-> "menor"
+Solving Pair: "free" <-> "gratis"
+Solving Pair: "study" <-> "estudio"
+Solving Pair: "couple" <-> "pareja"
+Solving Pair: "that is to say" <-> "es decir"
+Solving Pair: "jazz" <-> "jazz"
+Solving Pair: "three hundred" <-> "trescientos"
+Solving Pair: "parsley" <-> "perejil"
+Solving Pair: "bookcase" <-> "estantería"
+Solving Pair: "tomato" <-> "tomate"
+Solving Pair: "brand" <-> "marca"
+Solving Pair: "to offer" <-> "ofrecer"
+Solving Pair: "fantasy" <-> "fantasía"
+Solving Pair: "(I) can" <-> "puedo"
+Solving Pair: "be possible" <-> "es posible"
+Solving Pair: "scarf" <-> "bufanda"
+Solving Pair: "roof" <-> "techo"
+Solving Pair: "while" <-> "rato"
+Solving Pair: "in total" <-> "en total"
+Solving Pair: "talent" <-> "talento"
+Solving Pair: "leading" <-> "importante"
 Solved 21 tokens.
 Challenge type: extendedMatch
-XP credited during session (53156 -> 53166). Session complete!
+XP credited during session (53166 -> 53176). Session complete!
 Session loop ended.
-Session end. Streak: 1360, XP: 53156, lastExtended: 2026-12-29
-Post-session streak: 1360, XP: 53166, lastExtended: 2026-12-29
-✅ Session credited 10 XP; streak complete for 2026-12-29.
+Session end. Streak: 1360, XP: 53166, lastExtended: 2026-12-29
+Post-session streak: 1361, XP: 53176, lastExtended: 2026-12-30
+✅ Session credited 10 XP; streak complete for 2026-12-30.
 ```
